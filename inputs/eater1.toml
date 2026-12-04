@@ -1,0 +1,34 @@
+# Classic Eater 1 discovery benchmark in Barrister TOML format.
+# A glider approaches a 6x6 unknown catalyst region (state 2 = B).
+# Notice that 6x6 = 2^36 (~68.7 billion) candidate catalyst configurations;
+# differential propagation + Still-Life DDT + neutral-bit isolation solves it in milliseconds!
+
+pattern = '''
+x = 10, y = 10, rule = LifeHistory
+.A........$
+..A.......$
+3A........$
+..........$
+....6B....$
+....6B....$
+....6B....$
+....6B....$
+....6B....$
+....6B....!
+'''
+pattern-center = [0, 0]
+
+first-active-range = [1, 6]
+active-window-range = [1, 6]
+min-stable-interval = 6
+max-active-cells = 6
+max-ever-active-cells = 8
+active-bounds = [4, 4]
+ever-active-bounds = [4, 4]
+
+exempt-existing = true
+stabilise-results = true
+minimise-results = true
+stabilise-results-timeout = 2
+trim-results = true
+print-summary = true

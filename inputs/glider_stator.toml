@@ -1,0 +1,47 @@
+# Herschel-like / B-heptomino catalyst search with filters & per-cell constraints.
+# Demonstrates Barrister [[filter]], [[forbidden]], stator (state 5 = E), and bounds.
+
+pattern = '''
+x = 14, y = 12, rule = LifeHistory
+..............$
+..A...........$
+...A..........$
+.3A...........$
+..............$
+.....6B.......$
+.....6B.......$
+.....6B.......$
+.....6B.......$
+.....6B....2E.$
+.....6B....2E.$
+..............!
+'''
+pattern-center = [0, 0]
+
+first-active-range = [1, 7]
+active-window-range = [1, 7]
+min-stable-interval = 6
+max-active-cells = 6
+max-ever-active-cells = 8
+max-changes = 6
+max-cell-active-window = 6
+max-cell-active-streak = 5
+max-cell-stationary-distance = 2
+
+stabilise-results = true
+minimise-results = true
+stabilise-results-timeout = 2
+trim-results = true
+print-summary = true
+
+# Require the upper-left lane to be clear at gen 12 (glider did not bounce back there)
+[[filter]]
+filter = '''
+x = 3, y = 3, rule = LifeHistory
+3D$
+3D$
+3D!
+'''
+filter-type = "EXACT"
+filter-gen = 12
+filter-pos = [1, 1]

@@ -1,0 +1,34 @@
+# Real 7-cell Herschel catalyst search benchmark (8x8 unknown blue search area = 2^64 states!).
+# Places the search region right beside a Herschel's active eastern flank to discover real
+# still-life catalysts (blocks, boats, beehives, eaters, snakes, etc.).
+
+pattern = '''
+x = 14, y = 12, rule = LifeHistory
+..............$
+..............$
+..A...8B......$
+..A.A.8B......$
+..3A..8B......$
+....A.8B......$
+......8B......$
+......8B......$
+......8B......$
+......8B......$
+..............$
+..............!
+'''
+pattern-center = [0, 0]
+
+first-active-range = [1, 10]
+active-window-range = [1, 8]
+min-stable-interval = 6
+max-active-cells = 6
+max-ever-active-cells = 8
+active-bounds = [4, 4]
+ever-active-bounds = [4, 4]
+
+stabilise-results = true
+minimise-results = true
+stabilise-results-timeout = 1
+trim-results = true
+print-summary = true
