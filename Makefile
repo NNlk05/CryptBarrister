@@ -4,11 +4,11 @@ all: release
 
 release:
 	RUSTFLAGS="-C target-cpu=native" cargo build --release
-	cp target/release/rewinding ./rewinding
+	cp target/release/CryptBarrister ./CryptBarrister
 
 test:
 	cargo test
 
 clean:
 	cargo clean
-	rm -f ./rewinding
+	rm -f ./CryptBarrister

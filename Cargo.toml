@@ -1,5 +1,5 @@
 [package]
-name = "rewinding"
+name = "CryptBarrister"
 version = "0.1.0"
 edition = "2024"
 description = "Cryptanalysis-inspired Barrister catalyst search engine for Conway's Game of Life"

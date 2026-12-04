@@ -5,9 +5,9 @@ A cryptanalysis-inspired **Barrister-compatible** catalyst search engine for Con
 ## Build & Run
 
 ```bash
-make release          # builds optimized native binary ./rewinding
-./rewinding inputs/eater1.toml
-./rewinding inputs/herschel_catalyst.toml --max-solutions 10
+make release          # builds optimized native binary ./CryptBarrister
+./CryptBarrister inputs/eater1.toml
+./CryptBarrister inputs/herschel_catalyst.toml --max-solutions 10
 ```
 
 Run tests:
@@ -18,7 +18,7 @@ cargo test
 
 ## Architecture (Cryptanalysis Applied to Catalyst Search)
 
-`rewinding` models a Barrister catalyst search directly as a **related-input differential collision & key-recovery problem** with a constrained key schedule:
+`CryptBarrister` models a Barrister catalyst search directly as a **related-input differential collision & key-recovery problem** with a constrained key schedule:
 
 1. **Differential State Decomposition ($S^{(t)} = K \oplus \Delta^{(t)}$)**  
    Because the unknown catalyst $K$ satisfies the still-life key schedule $R(K) = K$, any cell outside the active differential cone $\Delta^{(t)}.\text{zoi}()$ automatically satisfies $\Delta^{(t+1)} = 0$ even when $K$ is completely undecided (**neutral-bit isolation**).

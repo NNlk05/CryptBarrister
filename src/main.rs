@@ -1,7 +1,7 @@
-//! `rewinding` — Cryptanalysis-inspired Barrister catalyst search engine for Conway's Game of Life.
+//! `CryptBarrister` — Cryptanalysis-inspired Barrister catalyst search engine for Conway's Game of Life.
 //!
 //! Usage:
-//!   rewinding <input.toml> [--max-solutions N] [--no-stats]
+//!   CryptBarrister <input.toml> [--max-solutions N] [--no-stats]
 
 mod bitgrid;
 mod config;
@@ -161,7 +161,7 @@ fn main() {
                 "# Solution {} (oscillator period={}, first_active={}, pop={}, stabilised={})",
                 idx + 1,
                 p,
-                sol.first_active,
+              sol.first_active,
                 sol.catalyst_pop,
                 sol.is_stabilised
             );
